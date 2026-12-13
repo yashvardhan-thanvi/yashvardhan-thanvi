@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YTTHEMIGHTY">
+  <a href="https://github.com/yashvardhan-thanvi">
     <img src="https://readme-typing-svg.demolab.com/?lines=5%2B+Years+%C2%B7+Enterprise+Architecture;Node.js+%C2%B7+Python+%C2%B7+Next.js+%C2%B7+React;Microservices+%C2%B7+Event-Driven+Architecture;AI+Agentic+Workflows+%C2%B7+BFF+Patterns;High-Throughput+APIs+%C2%B7+System+Design&font=Share+Tech+Mono&size=22&center=true&width=600&height=50&color=FFFFFF&vCenter=true&pause=1000" width="100%" alt="Typing SVG" />
   </a>
 </p>
@@ -25,9 +25,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YTTHEMIGHTY/YTTHEMIGHTY/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YTTHEMIGHTY/YTTHEMIGHTY/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YTTHEMIGHTY/YTTHEMIGHTY/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashvardhan-thanvi/yashvardhan-thanvi/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashvardhan-thanvi/yashvardhan-thanvi/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yashvardhan-thanvi/yashvardhan-thanvi/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
 
@@ -79,32 +79,32 @@
 
 <br />
 
-#### 📦 [create-dsa-lab](https://github.com/YTTHEMIGHTY/create-dsa-lab)
+#### 📦 [create-dsa-lab](https://github.com/yashvardhan-thanvi/create-dsa-lab)
 > *A CLI tool to scaffold a fully configured DSA practice lab with TypeScript, Jest, and a built-in dashboard.*
 
 <div align="center">
-  <a href="https://github.com/YTTHEMIGHTY/create-dsa-lab">
-    <img src="https://raw.githubusercontent.com/YTTHEMIGHTY/create-dsa-lab/main/demo.gif" alt="DSA Lab Demo" width="100%" />
+  <a href="https://github.com/yashvardhan-thanvi/create-dsa-lab">
+    <img src="https://raw.githubusercontent.com/yashvardhan-thanvi/create-dsa-lab/main/demo.gif" alt="DSA Lab Demo" width="100%" />
   </a>
   <br/><br/>
   <a href="https://www.npmjs.com/package/create-dsa-lab"><img src="https://img.shields.io/npm/v/create-dsa-lab?style=for-the-badge&logo=npm&logoColor=white&color=CB3837" alt="npm version" /></a>
   <a href="https://www.npmjs.com/package/create-dsa-lab"><img src="https://img.shields.io/npm/dt/create-dsa-lab?style=for-the-badge&logo=npm&logoColor=white&color=0d1117" alt="npm downloads" /></a>
-  <a href="https://github.com/YTTHEMIGHTY/create-dsa-lab"><img src="https://img.shields.io/github/stars/YTTHEMIGHTY/create-dsa-lab?style=for-the-badge&logo=github&logoColor=white&color=0d1117" alt="github stars" /></a>
+  <a href="https://github.com/yashvardhan-thanvi/create-dsa-lab"><img src="https://img.shields.io/github/stars/yashvardhan-thanvi/create-dsa-lab?style=for-the-badge&logo=github&logoColor=white&color=0d1117" alt="github stars" /></a>
 </div>
 
 <br />
 
-#### 🔍 [BigO Lens](https://github.com/YTTHEMIGHTY/bigo-lens)
+#### 🔍 [BigO Lens](https://github.com/yashvardhan-thanvi/bigo-lens)
 > *An offline VS Code Extension powering inline, pure AST-based Big-O time and space complexity annotations.*
 
 <div align="center">
-  <a href="https://github.com/YTTHEMIGHTY/bigo-lens">
-    <img src="https://raw.githubusercontent.com/YTTHEMIGHTY/bigo-lens/main/resources/breakdown.png" alt="BigO Lens Screenshot" width="100%" />
+  <a href="https://github.com/yashvardhan-thanvi/bigo-lens">
+    <img src="https://raw.githubusercontent.com/yashvardhan-thanvi/bigo-lens/main/resources/breakdown.png" alt="BigO Lens Screenshot" width="100%" />
   </a>
   <br/><br/>
   <a href="https://marketplace.visualstudio.com/items?itemName=YTTHEMIGHTY.bigo-lens"><img src="https://img.shields.io/visual-studio-marketplace/v/YTTHEMIGHTY.bigo-lens?style=for-the-badge&logo=visual-studio-code&logoColor=white&color=007ACC" alt="VS Marketplace Version" /></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=YTTHEMIGHTY.bigo-lens"><img src="https://img.shields.io/visual-studio-marketplace/d/YTTHEMIGHTY.bigo-lens?style=for-the-badge&logo=visual-studio-code&logoColor=white&color=0d1117" alt="VS Marketplace Downloads" /></a>
-  <a href="https://github.com/YTTHEMIGHTY/bigo-lens"><img src="https://img.shields.io/github/stars/YTTHEMIGHTY/bigo-lens?style=for-the-badge&logo=github&logoColor=white&color=0d1117" alt="github stars" /></a>
+  <a href="https://github.com/yashvardhan-thanvi/bigo-lens"><img src="https://img.shields.io/github/stars/yashvardhan-thanvi/bigo-lens?style=for-the-badge&logo=github&logoColor=white&color=0d1117" alt="github stars" /></a>
 </div>
 
 <br />
@@ -220,20 +220,20 @@
 
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YTTHEMIGHTY&show_icons=true&hide_border=true&title_color=339933&icon_color=a855f7&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YTTHEMIGHTY&layout=compact&hide_border=true&title_color=339933&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yashvardhan-thanvi&show_icons=true&hide_border=true&title_color=339933&icon_color=a855f7&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashvardhan-thanvi&layout=compact&hide_border=true&title_color=339933&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" width="48%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=YTTHEMIGHTY&theme=github-dark&hide_border=true&ring=339933&fire=a855f7&currStreakNum=c9d1d9&sideNums=c9d1d9&bg_color=0d1117" alt="streak stats" width="70%" />
+  <img src="https://streak-stats.demolab.com/?user=yashvardhan-thanvi&theme=github-dark&hide_border=true&ring=339933&fire=a855f7&currStreakNum=c9d1d9&sideNums=c9d1d9&bg_color=0d1117" alt="streak stats" width="70%" />
 </div>
 
 <br />
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YTTHEMIGHTY&theme=github-dark&hide_border=true&area=true&bg_color=0d1117&color=339933&line=4ade80&point=a855f7" alt="Activity Graph" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashvardhan-thanvi&theme=github-dark&hide_border=true&area=true&bg_color=0d1117&color=339933&line=4ade80&point=a855f7" alt="Activity Graph" width="95%" />
 </p>
 
 <p align="center">
