@@ -2,7 +2,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Runs every day at midnight (UTC)
+    - cron: "29 1 * * *" # Off-peak daily schedule (01:29 UTC) avoids 00:00 UTC congestion
   workflow_dispatch: # Allows manual trigger
   push:
     branches:
