@@ -9,7 +9,7 @@
   <a href="https://linkedin.com/in/yashvardhan-thanvi">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/5ZZVdbISOr/">
+  <a href="https://leetcode.com/u/yashvardhan-thanvi/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
