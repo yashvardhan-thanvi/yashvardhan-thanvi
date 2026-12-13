@@ -2,7 +2,9 @@ name: ⏱️ Update Experience Version
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Run daily at midnight UTC
+    # Off-peak twice-daily schedule avoids GitHub's congested 00:00 UTC slot
+    # and provides a same-day fallback if the first run is delayed.
+    - cron: '17 1,13 * * *'
   workflow_dispatch: # Allow manual trigger
 
 permissions:
