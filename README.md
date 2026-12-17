@@ -38,7 +38,7 @@
 ```json
 {
   "name": "yashvardhan-thanvi",
-  "version": "5.9.6",
+  "version": "5.9.7",
   "description": "Senior Full Stack Engineer · building robust platforms since Feb 2021",
   "main": "node.js + python + next.js + typescript",
   "scripts": {
